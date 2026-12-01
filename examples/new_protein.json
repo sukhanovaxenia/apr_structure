@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "name": "My supplied APRs",
+  "reference_fasta": "inputs/reference.fasta",
+  "output_dir": "results",
+  "apr": {
+    "regions": "inputs/consensus_regions.tsv",
+    "prediction_fasta": "inputs/prediction_input.fasta",
+    "coordinates": "1-inclusive"
+  },
+  "structures": [
+    {
+      "id": "protein_native",
+      "protein": "REPLACE_WITH_FASTA_ID",
+      "source": "experimental",
+      "expected_chains": 1,
+      "native_context": "monomer",
+      "assembly_description": "REPLACE_WITH_VERIFIED_ASSEMBLY_DESCRIPTION",
+      "mmcif": "inputs/biological_assembly.cif",
+      "metrics_dir": "cache/protein_native",
+      "coordinates": "cache/protein_native/coordinates.pdb",
+      "coordinate_numbering": "canonical",
+      "keep_ligands": [],
+      "ligand_context_available": false,
+      "view": {"chain": "A", "width": 1600, "height": 1100}
+    }
+  ],
+  "statistics": {
+    "primary": "AA_standardized_RSA",
+    "minimum_type_count": 5,
+    "composition_draws": 10000,
+    "seed": 20261120
+  },
+  "quality": {"minimum_occupancy": 0.95, "minimum_plddt": 70},
+  "sasa": {"probe_radius": 1.4, "sr_points": 2000, "lr_slices": 100},
+  "contacts": {"cutoff_angstrom": 5.0, "exclude_same_chain_sequence_separation_le": 2}
+}

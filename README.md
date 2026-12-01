@@ -154,4 +154,3 @@ Tests cover bad sequence/numbering rejection, exact-shift resolution, missing
 data, composition sampling, chain dependence, noncontiguous MSA projections,
 analytic SASA geometries and a synthetic non-GAPDH dimer with a GOL ligand.
 Synthetic test windows are not included in the biological GAPDH results.
-
